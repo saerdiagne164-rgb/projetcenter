@@ -1,0 +1,816 @@
+<!-- 
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NDARTECH - Administration</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+                         <!-- HEADER -->
+<!-- <header> -->
+                    <!-- BARRE DE NAVIGATION -->
+<!-- <div>
+    <nav class="navbar navbar-expand-lg navbar-light bg-warning">
+            <a class="navbar-brand text-primary" href="#">NDARTECH</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+             <span class="navbar-toggler-icon"></span>
+            </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#tableau-de-bord">Tableau de bord</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#gestion-apprenants">Gestion des apprenants</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#mon-compte">Mon compte</a>
+                    </li>
+
+            </ul>
+        
+        </div>
+    </nav>
+</div>
+    </header> -->
+
+                         <!-- MENU PRINCIPAL -->
+    <!-- <main> -->
+        
+<!-- STATISTIQUES -->
+<!-- <section class="container my-5">
+
+    <h2 class="mb-4 text-center text-primary">Tableau de bord</h2>
+
+    <div class="row"> -->
+
+        <!-- CARD 1 -->
+        <!-- <div class="col-md-3">
+            <div class="card shadow border-0 p-3">
+                <h6 class="text-muted">Total apprenants</h6>
+                <h2 class="fw-bold text-primary">120</h2>
+            </div>
+        </div> -->
+
+        <!-- CARD 2 -->
+        <!-- <div class="col-md-3">
+            <div class="card shadow border-0 p-3">
+                <h6 class="text-muted">Apprenants actifs</h6>
+                <h2 class="fw-bold text-primary">85</h2>
+            </div>
+        </div> -->
+
+        <!-- CARD 3 -->
+        <!-- <div class="col-md-3">
+            <div class="card shadow border-0 p-3">
+                <h6 class="text-muted">En attente</h6>
+                <h2 class="fw-bold text-primary">20</h2>
+            </div>
+        </div> -->
+
+        <!-- CARD 4 -->
+        <!-- <div class="col-md-3">
+            <div class="card shadow border-0 p-3">
+                <h6 class="text-muted">Certifiés</h6>
+                <h2 class="fw-bold text-primary">15</h2>
+            </div>
+        </div>
+
+    </div>
+</section> -->
+                        <!-- TABLEAU -->
+<!-- <table class="container table mt-3">
+  <thead> -->
+                        <!-- En tete -->
+    <!-- <tr>
+        <th scope="col">Nom</th>
+        <th scope="col">Prenom</th>
+        <th scope="col">Formation</th>
+        <th scope="col">Statut</th>
+    </tr>
+  </thead>
+                   
+  <tbody> -->
+             <!-- colonne 1 -->
+    <!-- <tr>
+        <td>Fall</td>
+        <td>Amadou</td>
+        <td>Bureautique</td>
+        <td><span class="badge bg-primary">actifs</span></td>
+    </tr> -->
+             <!-- colonne 2 -->
+    <!-- <tr>
+        <td>Ndiaye</td>
+        <td>Fatou</td>
+        <td>Developpement</td>
+         <td><span class="badge bg-primary">actifs</span></td>
+    </tr> -->
+        <!-- colonne 3 -->
+    <!-- <tr>
+        <td >Diop</td>
+        <td>Alioune</td>
+        <td>infographie</td>
+         <td><span class="badge bg-warning">En attente</span></td>
+    </tr> -->
+             <!-- colonne 4 -->
+    <!-- <tr>
+        <td >Ba</td>
+        <td>Mariama</td>
+        <td>Bureautique</td>
+         <td><span class="badge bg-info">Certifié</span></td>
+    </tr>
+  </tbody>
+</table> -->
+                            <!-- Button -->
+<!-- <div class=" container mt-3">
+        <h4 class="text-center text-primary">Gestion des apprenants</h4>
+            <button class="btn btn-success" >Ajouter</button>
+            <button class="btn btn-info" >Modifier</button>
+            <button class="btn btn-danger" >Supprimer</button>
+            <button class="btn btn-warning" >Consulter</button> 
+</div> -->
+                    <!-- MODAL -->
+<!-- <div class="container">
+    <button type="button " class="mt-3 btn btn-primary"
+        data-bs-toggle="modal" data-bs-target="#ajouterApprenant">
+        Ajouter un apprenant
+    </button>
+    <div class="modal fade" id="ajouterApprenant" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+              
+    <div class="modal-header">
+            <h5 class="modal-title">Ajouter un apprenant</h5>
+            <button type="button" class="btn-close"
+                data-bs-dismiss="modal" aria-label="Close">
+            </button>
+    </div>
+    
+     <div class=" mt-3">
+        <form>
+    
+            <div class="mb-3">
+                <label class="form-label">Nom</label>
+                <input type="text" class="form-control"
+                    placeholder="Entrez le nom">
+            </div>
+    
+            <div class="mb-3">
+                <label class="form-label">Prénom</label>
+                <input type="text" class="form-control"
+                        placeholder="Entrez le prénom">
+            </div>
+    
+            <div class="mb-3">
+                <label class="form-label">Téléphone</label>
+                <input type="tel" class="form-control"
+                     placeholder="Entrez le numéro">
+            </div>
+    
+            <div class="mb-3">
+                <label class="form-label">Formation</label>
+                <select class="form-select">
+                    <option selected>Choisir une formation</option>
+                    <option>Bureautique</option>
+                    <option>Développement Web</option>
+                    <option>Design Graphique</option>
+                    <option>Marketing Digital</option>
+                </select>
+            </div>
+    
+        </form>
+    
+    </div>
+</div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary"
+                    data-bs-dismiss="modal">
+                    Annuler
+                </button>
+
+                <button type="button" class="btn btn-primary">
+                    Enregistrer
+                </button>
+            </div>
+
+        </div>
+    </div>
+</div> -->
+    
+                    <!-- PAGINATION -->
+<!-- <nav class="mt-4">
+        <ul class="pagination">
+            <li class="page-item">
+                <a class="page-link" href="#">Précédent</a>
+            </li>
+            <li class="page-item active">
+                <a class="page-link" href="#">1</a>
+            </li>
+             <li class="page-item">
+                <a class="page-link" href="#">2</a>
+            </li>
+            <li class="page-item">
+                <a class="page-link" href="#">3</a>
+            </li>
+    <li class="page-item"><a class="page-link" href="#">Suivant</a>
+  </li>
+</ul>
+</nav>
+
+    </main> -->
+
+                     <!-- PIED DE PAGE -->
+
+    <!-- <footer class="text-center bg-warning py-4">
+                <h3>Nous contacter</h3>
+                <p><i class="bi bi-geo-alt"></i> Saint-Louis, Sénégal</p>
+                <p><i class="bi bi-envelope"></i> Adresse e-mail à renseigner</p>
+                <p><i class="bi bi-telephone"></i> Téléphone à renseigner</p>
+            </div>
+        <p>© 2026 NDARTECH - Tous droits réservés.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html> --> 
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NDARTECH | Administration</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #123b72;
+            --secondary: #f59e0b;
+            --light-bg: #f4f7fb;
+        }
+
+        body {
+            background: var(--light-bg);
+            font-family: 'Segoe UI', sans-serif;
+            color: #263449;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background: var(--primary);
+            padding: 15px 0;
+        }
+
+        .navbar-brand {
+            font-size: 25px;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+
+        .navbar-brand span {
+            color: var(--secondary);
+        }
+
+        .nav-link {
+            color: white !important;
+            margin-left: 15px;
+            transition: .3s;
+        }
+
+        .nav-link:hover {
+            color: var(--secondary) !important;
+        }
+
+        /* HEADER */
+        .welcome {
+            background: linear-gradient(120deg, #123b72, #2463a5);
+            color: white;
+            padding: 35px;
+            border-radius: 15px;
+            margin-top: 30px;
+        }
+
+        .welcome h1 {
+            font-weight: 700;
+        }
+
+        /* STATISTIQUES */
+        .stat-card {
+            background: white;
+            padding: 25px;
+            border-radius: 14px;
+            border: none;
+            box-shadow: 0 4px 15px rgba(0,0,0,.05);
+            transition: .3s;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 22px rgba(0,0,0,.09);
+        }
+
+        .stat-icon {
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            font-size: 23px;
+        }
+
+        .stat-number {
+            font-size: 30px;
+            font-weight: 800;
+            margin-top: 12px;
+        }
+
+        /* TABLEAU */
+        .table-container {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0,0,0,.04);
+        }
+
+        .table thead th {
+            background: #eef3f9;
+            color: var(--primary);
+            padding: 15px;
+            white-space: nowrap;
+        }
+
+        .table tbody td {
+            padding: 16px 15px;
+            vertical-align: middle;
+        }
+
+        .table tbody tr:hover {
+            background: #f8faff;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            border-color: var(--primary);
+        }
+
+        .btn-primary:hover {
+            background: #0b2b56;
+        }
+
+        .search-box {
+            max-width: 300px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #102d53;
+            color: white;
+            margin-top: 60px;
+            padding: 35px 0 15px;
+        }
+
+        footer i {
+            color: var(--secondary);
+        }
+
+        @media(max-width: 768px) {
+            .welcome {
+                padding: 25px;
+            }
+
+            .table-container {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+
+        <a class="navbar-brand" href="#">NDAR<span>TECH</span></a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="#dashboard">Tableau de bord</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#apprenants">Apprenants</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+</nav>
+
+<main class="container">
+
+    <!-- BIENVENUE -->
+    <section class="welcome" id="dashboard">
+        <h1>Bienvenue sur NDARTECH</h1>
+        <p class="mb-0">
+            Gérez facilement vos apprenants et suivez les activités
+            de votre centre de formation.
+        </p>
+    </section>
+
+    <!-- STATISTIQUES -->
+    <section class="my-5">
+
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h3 class="fw-bold">Tableau de bord</h3>
+            <span class="text-muted">Année académique 2026</span>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-3">
+                <div class="stat-card">
+                    <div class="stat-icon bg-primary-subtle text-primary">
+                        <i class="bi bi-people-fill"></i>
+                    </div>
+                    <p class="text-muted mt-3 mb-0">Total apprenants</p>
+                    <div class="stat-number" id="total">4</div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="stat-card">
+                    <div class="stat-icon bg-success-subtle text-success">
+                        <i class="bi bi-person-check-fill"></i>
+                    </div>
+                    <p class="text-muted mt-3 mb-0">Apprenants actifs</p>
+                    <div class="stat-number" id="actifs">2</div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="stat-card">
+                    <div class="stat-icon bg-warning-subtle text-warning">
+                        <i class="bi bi-hourglass-split"></i>
+                    </div>
+                    <p class="text-muted mt-3 mb-0">En attente</p>
+                    <div class="stat-number" id="attente">1</div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="stat-card">
+                    <div class="stat-icon bg-info-subtle text-info">
+                        <i class="bi bi-award-fill"></i>
+                    </div>
+                    <p class="text-muted mt-3 mb-0">Certifiés</p>
+                    <div class="stat-number" id="certifies">1</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- GESTION DES APPRENANTS -->
+    <section class="table-container my-5" id="apprenants">
+
+        <div class="d-flex flex-wrap justify-content-between
+                    align-items-center gap-3 mb-4">
+
+            <div>
+                <h3 class="fw-bold mb-1">Gestion des apprenants</h3>
+                <p class="text-muted mb-0">
+                    Consultez et gérez les inscriptions.
+                </p>
+            </div>
+
+            <button class="btn btn-primary"
+                data-bs-toggle="modal"
+                data-bs-target="#modalAjout">
+                <i class="bi bi-plus-circle me-2"></i>
+                Ajouter un apprenant
+            </button>
+
+        </div>
+
+        <!-- RECHERCHE -->
+        <div class="search-box mb-4">
+            <input type="search" id="recherche"
+                class="form-control"
+                placeholder="Rechercher un apprenant...">
+        </div>
+
+        <!-- TABLEAU -->
+        <div class="table-responsive">
+            <table class="table align-middle">
+                <thead>
+                    <tr>
+                        <th>Nom</th>
+                        <th>Prénom</th>
+                        <th>Formation</th>
+                        <th>Statut</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="listeApprenants">
+
+                    <tr>
+                        <td>Fall</td>
+                        <td>Amadou</td>
+                        <td>Bureautique</td>
+                        <td><span class="badge bg-success">Actif</span></td>
+                        <td>
+                            <button class="btn btn-sm btn-danger"
+                                onclick="supprimer(this)">
+                                <i class="bi bi-trash"></i>
+                            </button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Ndiaye</td>
+                        <td>Fatou</td>
+                        <td>Développement Web</td>
+                        <td><span class="badge bg-success">Actif</span></td>
+                        <td>
+                            <button class="btn btn-sm btn-danger"
+                                onclick="supprimer(this)">
+                                <i class="bi bi-trash"></i>
+                            </button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Diop</td>
+                        <td>Alioune</td>
+                        <td>Design Graphique</td>
+                        <td><span class="badge bg-warning text-dark">En attente</span></td>
+                        <td>
+                            <button class="btn btn-sm btn-danger"
+                                onclick="supprimer(this)">
+                                <i class="bi bi-trash"></i>
+                            </button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Ba</td>
+                        <td>Mariama</td>
+                        <td>Bureautique</td>
+                        <td><span class="badge bg-info">Certifié</span></td>
+                        <td>
+                            <button class="btn btn-sm btn-danger"
+                                onclick="supprimer(this)">
+                                <i class="bi bi-trash"></i>
+                            </button>
+                        </td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </div>
+
+        <!-- PAGINATION -->
+        <nav class="mt-4">
+            <ul class="pagination justify-content-end">
+                <li class="page-item disabled">
+                    <a class="page-link" href="#">Précédent</a>
+                </li>
+                <li class="page-item active">
+                    <a class="page-link" href="#">1</a>
+                </li>
+                <li class="page-item">
+                    <a class="page-link" href="#">2</a>
+                </li>
+                <li class="page-item">
+                    <a class="page-link" href="#">Suivant</a>
+                </li>
+            </ul>
+        </nav>
+
+    </section>
+
+</main>
+
+<!-- MODAL AJOUT -->
+<div class="modal fade" id="modalAjout" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title fw-bold">
+                    <i class="bi bi-person-plus me-2"></i>
+                    Ajouter un apprenant
+                </h5>
+                <button type="button" class="btn-close"
+                    data-bs-dismiss="modal"></button>
+            </div>
+
+            <form id="formApprenant">
+
+                <div class="modal-body">
+
+                    <div class="mb-3">
+                        <label class="form-label">Nom</label>
+                        <input type="text" id="nom"
+                            class="form-control"
+                            placeholder="Entrez le nom" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Prénom</label>
+                        <input type="text" id="prenom"
+                            class="form-control"
+                            placeholder="Entrez le prénom" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Téléphone</label>
+                        <input type="tel" id="telephone"
+                            class="form-control"
+                            placeholder="77 000 00 00" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Formation</label>
+                        <select id="formation"
+                            class="form-select" required>
+                            <option value="">Choisir une formation</option>
+                            <option>Bureautique</option>
+                            <option>Développement Web</option>
+                            <option>Design Graphique</option>
+                            <option>Marketing Digital</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                        Annuler
+                    </button>
+
+                    <button type="submit" class="btn btn-primary">
+                        <i class="bi bi-check-circle me-1"></i>
+                        Enregistrer
+                    </button>
+                </div>
+
+            </form>
+
+        </div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer id="contact">
+    <div class="container text-center">
+
+        <h3 class="fw-bold">NDARTECH</h3>
+        <p>Votre avenir numérique commence ici.</p>
+
+        <div class="my-4">
+            <p><i class="bi bi-geo-alt-fill me-2"></i>
+                Saint-Louis, Sénégal</p>
+
+            <p><i class="bi bi-envelope-fill me-2"></i>
+                contact@ndartech.com</p>
+
+            <p><i class="bi bi-telephone-fill me-2"></i>
+                Contactez notre centre</p>
+        </div>
+
+        <hr>
+
+        <p class="mb-0">
+            &copy; 2026 NDARTECH - Tous droits réservés.
+        </p>
+
+    </div>
+</footer>
+
+<!-- JAVASCRIPT -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+
+// AJOUTER UN APPRENANT
+document.getElementById("formApprenant")
+.addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    let nom = document.getElementById("nom").value;
+    let prenom = document.getElementById("prenom").value;
+    let formation = document.getElementById("formation").value;
+
+    let tableau = document.getElementById("listeApprenants");
+
+    let ligne = document.createElement("tr");
+
+    ligne.innerHTML = `
+        <td>${nom}</td>
+        <td>${prenom}</td>
+        <td>${formation}</td>
+        <td><span class="badge bg-success">Actif</span></td>
+        <td>
+            <button class="btn btn-sm btn-danger"
+                onclick="supprimer(this)">
+                <i class="bi bi-trash"></i>
+            </button>
+        </td>
+    `;
+
+    tableau.appendChild(ligne);
+
+    this.reset();
+
+    bootstrap.Modal.getInstance(
+        document.getElementById("modalAjout")
+    ).hide();
+
+    actualiserStatistiques();
+});
+
+// SUPPRIMER UN APPRENANT
+function supprimer(bouton) {
+
+    if(confirm("Voulez-vous vraiment supprimer cet apprenant ?")) {
+        bouton.closest("tr").remove();
+        actualiserStatistiques();
+    }
+
+}
+
+// ACTUALISER LES STATISTIQUES
+function actualiserStatistiques() {
+
+    let lignes = document.querySelectorAll("#listeApprenants tr");
+
+    let actifs = 0;
+    let attente = 0;
+    let certifies = 0;
+
+    lignes.forEach(function(ligne) {
+
+        let statut = ligne.querySelector(".badge").textContent.trim();
+
+        if(statut === "Actif") actifs++;
+        if(statut === "En attente") attente++;
+        if(statut === "Certifié") certifies++;
+
+    });
+
+    document.getElementById("total").textContent = lignes.length;
+    document.getElementById("actifs").textContent = actifs;
+    document.getElementById("attente").textContent = attente;
+    document.getElementById("certifies").textContent = certifies;
+
+}
+
+// RECHERCHE
+document.getElementById("recherche")
+.addEventListener("input", function() {
+
+    let recherche = this.value.toLowerCase();
+
+    document.querySelectorAll("#listeApprenants tr")
+    .forEach(function(ligne) {
+
+        ligne.style.display =
+            ligne.textContent.toLowerCase().includes(recherche)
+            ? ""
+            : "none";
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
+
